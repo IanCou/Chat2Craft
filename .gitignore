@@ -1,0 +1,8 @@
+# Gradle / ForgeGradle output
+build/
+.gradle/
+run/
+out/
+*.iml
+.idea/
+.DS_Store
